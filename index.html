@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#143b4a">
+  <meta name="description" content="2026 北海道五天四夜手機旅行手冊">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="extras.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <title>北海道・五日散策</title>
+</head>
+<body>
+  <header class="masthead">
+    <div class="mast-inner">
+      <p class="eyebrow">SAPPORO · OTARU · CHITOSE</p>
+      <h1>北海道，慢慢走。</h1>
+      <p class="lead">五天四夜・一份能放進口袋的旅行手冊</p>
+      <div class="trip-facts" aria-label="旅程摘要">
+        <span>9/3 四 — 9/7 一</span><span>4 晚</span><span>alphabed inn 大通公園</span>
+      </div>
+      <div class="countdown" id="countdown">正在計算出發倒數…</div>
+    </div>
+  </header>
+
+  <nav class="tabs" aria-label="行程分頁">
+    <div class="tabs-track" id="tabs">
+      <button class="tab active" data-page="prep">行前</button>
+      <button class="tab" data-page="day1">D1</button>
+      <button class="tab" data-page="day2">D2</button>
+      <button class="tab" data-page="day3">D3</button>
+      <button class="tab" data-page="day4">D4</button>
+      <button class="tab" data-page="day5">D5</button>
+      <button class="tab" data-page="jr">JR 時刻表</button>
+      <button class="tab" data-page="guide">部署</button>
+    </div>
+  </nav>
+
+  <main id="app" class="shell">
+    <div class="quickbar" aria-label="快速功能">
+      <button id="todayBtn" class="quick-btn">📅 今天行程</button>
+      <a class="quick-btn" href="https://www.google.com/maps/dir/?api=1&destination=ALPHABED%20INN%20Sapporo%20Odori%20Park&travelmode=walking" target="_blank" rel="noopener">🏨 回飯店</a>
+      <button id="shareBtn" class="quick-btn">↗ 分享</button>
+    </div>
+    <section id="prep" class="page active" data-title="行前準備"></section>
+    <section id="day1" class="page" data-title="Day 1"></section>
+    <section id="day2" class="page" data-title="Day 2"></section>
+    <section id="day3" class="page" data-title="Day 3"></section>
+    <section id="day4" class="page" data-title="Day 4"></section>
+    <section id="day5" class="page" data-title="Day 5"></section>
+    <section id="jr" class="page" data-title="JR 時刻表"></section>
+    <section id="guide" class="page" data-title="旅行指南"></section>
+  </main>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <footer><p>旅程資料請於出發前 1–2 天再確認。導航與即時天氣需要網路。</p></footer>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
