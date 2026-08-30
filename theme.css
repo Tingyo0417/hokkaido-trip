@@ -1,4 +1,4 @@
-html[data-theme="dark"] .tabs{background:rgba(14,32,39,.92)}
+html[data-theme="dark"] .tabs,html.dark .tabs{background:rgba(14,32,39,.92)}
 .hero-sapporo{background-image:url('images/day1-sapporo.webp')}
 .hero-otaru{background-image:url('images/day2-otaru.webp')}
 .hero-noboribetsu{background-image:url('images/day3-noboribetsu.webp')}
@@ -8,4 +8,5 @@ html[data-theme="dark"] .tabs{background:rgba(14,32,39,.92)}
 .notice{background:var(--notice);color:var(--notice-ink)}
 .soft-btn{background:var(--soft);color:var(--ink)}
 .quick-btn:last-child{margin-left:auto}
+body,.tabs,.stop-card,.info-card,.quick-btn,.notice,.soft-btn{transition:background-color .2s ease,color .2s ease,border-color .2s ease}
 @media(max-width:640px){.quick-btn:last-child{margin-left:0}}
