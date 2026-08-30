@@ -1,0 +1,11 @@
+html[data-theme="dark"] .tabs{background:rgba(14,32,39,.92)}
+.hero-sapporo{background-image:url('images/day1-sapporo.webp')}
+.hero-otaru{background-image:url('images/day2-otaru.webp')}
+.hero-noboribetsu{background-image:url('images/day3-noboribetsu.webp')}
+.hero-shiroi{background-image:url('images/day4-shiroi-koibito.webp')}
+.hero-new-chitose{background-image:url('images/day5-new-chitose.webp')}
+.hero-sapporo,.hero-otaru,.hero-noboribetsu,.hero-shiroi,.hero-new-chitose{background-size:cover;background-position:center}
+.notice{background:var(--notice);color:var(--notice-ink)}
+.soft-btn{background:var(--soft);color:var(--ink)}
+.quick-btn:last-child{margin-left:auto}
+@media(max-width:640px){.quick-btn:last-child{margin-left:0}}

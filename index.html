@@ -5,11 +5,13 @@
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#143b4a">
   <meta name="description" content="2026 北海道五天四夜手機旅行手冊">
+  <script>document.documentElement.dataset.theme=localStorage.getItem('hk-theme')||((matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light')</script>
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="icons/icon.svg">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="extras.css">
+  <link rel="stylesheet" href="theme.css">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
   <title>北海道・五日散策</title>
 </head>
@@ -44,6 +46,7 @@
       <button id="todayBtn" class="quick-btn">📅 今天行程</button>
       <a class="quick-btn" href="https://www.google.com/maps/dir/?api=1&destination=ALPHABED%20INN%20Sapporo%20Odori%20Park&travelmode=walking" target="_blank" rel="noopener">🏨 回飯店</a>
       <button id="shareBtn" class="quick-btn">↗ 分享</button>
+      <button id="themeBtn" class="quick-btn" aria-label="切換深色模式" aria-pressed="false">◐ 深色模式</button>
     </div>
     <section id="prep" class="page active" data-title="行前準備"></section>
     <section id="day1" class="page" data-title="Day 1"></section>
